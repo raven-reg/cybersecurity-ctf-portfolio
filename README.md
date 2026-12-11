@@ -18,6 +18,7 @@ Everything here relates to authorized training environments or my own isolated l
 - [Blue: Windows SMB security](writeups/blue-eternalblue.md) — Windows security and patch management
 - [WhoAmITang: Web-to-Shell](writeups/whoamitang-web-to-shell.md) — input handling and upload security
 - [WhoAmITang: Database and Path Traversal](writeups/whoamitang-database-and-path-traversal.md) — authentication and safe file access
+- [WhoAmITang: Parameter Tampering](writeups/whoamitang-parameter-tampering.md) — mass assignment and server-side authorization
 - [OhSINT and Sakura](writeups/ohsint-and-sakura.md) — passive OSINT and privacy
 - [Wireless Security and ESP32 Marauder](writeups/wireless-and-esp32-marauder.md) — wireless security concepts and a hardware project
 
